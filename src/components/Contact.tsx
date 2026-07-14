@@ -45,9 +45,9 @@ const links = [
 export default function Contact() {
   return (
     <section id="contato" className="mx-auto max-w-5xl px-6 py-24">
-      <Reveal className="relative overflow-hidden rounded-3xl border border-border bg-surface px-6 py-16 text-center sm:px-12">
+      <Reveal className="shape-card relative overflow-hidden border border-violet/25 bg-surface px-6 py-16 text-center sm:px-12">
         <div
-          className="animate-blob pointer-events-none absolute -bottom-24 left-1/2 h-72 w-[32rem] -translate-x-1/2 rounded-full bg-gradient-to-r from-violet/20 via-pink/20 to-cyan/20 blur-3xl"
+          className="blob-mask animate-blob pointer-events-none absolute -bottom-24 left-1/2 h-72 w-[32rem] -translate-x-1/2 bg-gradient-to-r from-violet/25 via-pink/25 to-orange/20 blur-3xl"
           aria-hidden
         />
         <div className="relative">
@@ -65,7 +65,7 @@ export default function Contact() {
                   href={link.href}
                   target="_blank"
                   rel="noreferrer"
-                  className={`group flex h-full flex-col items-center gap-3 rounded-2xl border bg-background px-4 py-6 transition-all duration-300 hover:-translate-y-1 hover:shadow-xl ${link.color}`}
+                  className={`shape-card-alt group flex h-full flex-col items-center gap-3 border bg-background px-4 py-6 transition-all duration-300 hover:-translate-y-1 hover:shadow-xl ${link.color}`}
                 >
                   <link.icon
                     size={22}

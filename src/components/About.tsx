@@ -18,7 +18,7 @@ export default function About() {
 
       <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
         <Reveal delay={0.05} className="sm:col-span-2 lg:row-span-2">
-          <div className="glow-card h-full rounded-2xl border border-border bg-surface p-6 sm:p-8">
+          <div className="glow-card shape-card h-full border border-violet/25 bg-surface p-6 sm:p-8">
             <p className="text-base leading-relaxed text-muted sm:text-lg">
               {profile.bio}
             </p>
@@ -26,8 +26,8 @@ export default function About() {
         </Reveal>
 
         <Reveal delay={0.1}>
-          <div className="flex h-full items-center gap-3 rounded-2xl border border-border bg-surface p-6 transition-colors hover:border-cyan/40">
-            <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-cyan/10 text-cyan">
+          <div className="shape-card-alt flex h-full items-center gap-3 border border-cyan/25 bg-surface p-6 transition-colors hover:border-cyan/60">
+            <span className="blob-mask flex h-10 w-10 shrink-0 items-center justify-center bg-cyan/15 text-cyan">
               <MapPin size={18} strokeWidth={1.75} />
             </span>
             <div>
@@ -38,8 +38,8 @@ export default function About() {
         </Reveal>
 
         <Reveal delay={0.15}>
-          <div className="flex h-full items-center gap-3 rounded-2xl border border-border bg-surface p-6 transition-colors hover:border-violet/40">
-            <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-violet/10 text-violet">
+          <div className="shape-card flex h-full items-center gap-3 border border-violet/25 bg-surface p-6 transition-colors hover:border-violet/60">
+            <span className="blob-mask flex h-10 w-10 shrink-0 items-center justify-center bg-violet/15 text-violet">
               <GraduationCap size={18} strokeWidth={1.75} />
             </span>
             <div>
@@ -50,8 +50,8 @@ export default function About() {
         </Reveal>
 
         <Reveal delay={0.2}>
-          <div className="flex h-full items-center gap-3 rounded-2xl border border-border bg-surface p-6 transition-colors hover:border-lime/40">
-            <span className="relative flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-lime/10 text-lime">
+          <div className="shape-card-alt flex h-full items-center gap-3 border border-lime/25 bg-surface p-6 transition-colors hover:border-lime/60">
+            <span className="blob-mask relative flex h-10 w-10 shrink-0 items-center justify-center bg-lime/15 text-lime">
               <Sparkles size={18} strokeWidth={1.75} />
               <span className="absolute right-0 top-0 h-2 w-2 animate-pulse rounded-full bg-lime" />
             </span>
@@ -67,9 +67,9 @@ export default function About() {
             href={profile.social.github}
             target="_blank"
             rel="noreferrer"
-            className="group flex h-full items-center gap-3 rounded-2xl border border-border bg-surface p-6 transition-colors hover:border-pink/40"
+            className="shape-card group flex h-full items-center gap-3 border border-pink/25 bg-surface p-6 transition-colors hover:border-pink/60"
           >
-            <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-pink/10 text-pink transition-transform group-hover:rotate-6">
+            <span className="blob-mask flex h-10 w-10 shrink-0 items-center justify-center bg-pink/15 text-pink transition-transform group-hover:rotate-6">
               <GithubIcon size={18} />
             </span>
             <div>

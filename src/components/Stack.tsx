@@ -2,10 +2,10 @@ import { stack } from "@/data/profile";
 import Reveal from "./Reveal";
 
 const colorMap: Record<string, string> = {
-  violet: "border-violet/40 text-violet hover:bg-violet/10 hover:shadow-violet/20",
-  pink: "border-pink/40 text-pink hover:bg-pink/10 hover:shadow-pink/20",
-  cyan: "border-cyan/40 text-cyan hover:bg-cyan/10 hover:shadow-cyan/20",
-  lime: "border-lime/40 text-lime hover:bg-lime/10 hover:shadow-lime/20",
+  violet: "border-violet/40 bg-violet/5 text-violet hover:bg-violet/15 hover:shadow-violet/20",
+  pink: "border-pink/40 bg-pink/5 text-pink hover:bg-pink/15 hover:shadow-pink/20",
+  cyan: "border-cyan/40 bg-cyan/5 text-cyan hover:bg-cyan/15 hover:shadow-cyan/20",
+  lime: "border-lime/40 bg-lime/5 text-lime hover:bg-lime/15 hover:shadow-lime/20",
 };
 
 const marqueeItems = [...stack, ...stack];
@@ -25,7 +25,7 @@ export default function Stack() {
             {stack.map((tech) => (
               <span
                 key={tech.name}
-                className={`rounded-full border bg-surface px-4 py-2 text-sm font-medium shadow-[0_0_0_0] transition-all hover:-translate-y-0.5 hover:shadow-lg ${colorMap[tech.color]}`}
+                className={`rounded-full border px-4 py-2 text-sm font-medium shadow-[0_0_0_0] transition-all hover:-translate-y-0.5 hover:shadow-lg ${colorMap[tech.color]}`}
               >
                 {tech.name}
               </span>

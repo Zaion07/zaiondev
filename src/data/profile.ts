@@ -3,7 +3,7 @@ export const profile = {
   fullName: "Gabriel da Silva Zaion",
   role: "Estudante de Ciência da Computação & Dev Fullstack",
   age: 22,
-  location: "Santiago, RS",
+  location: "Nova Esperança do Sul, RS",
   tagline: "transformando ideias em código",
   bio: "Tenho 22 anos e curso Ciência da Computação na URI - Santiago (Universidade Regional Integrada do Alto Uruguai). Trabalho como desenvolvedor fullstack, construindo desde interfaces web até APIs e aplicativos mobile, sempre buscando aprender novas tecnologias e transformar ideias em produtos reais.",
   email: "gabrielzaion7@gmail.com",

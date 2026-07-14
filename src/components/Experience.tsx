@@ -13,11 +13,11 @@ export default function Experience() {
         </p>
       </Reveal>
 
-      <ol className="mt-10 space-y-8 border-l border-border pl-8">
+      <ol className="mt-10 space-y-8 border-l border-lime/30 pl-8">
         {education.map((item, i) => (
           <li key={item.title}>
             <Reveal delay={i * 0.1} className="relative">
-              <span className="absolute -left-[2.35rem] top-1 h-3 w-3 animate-pulse rounded-full bg-gradient-to-r from-violet to-cyan" />
+              <span className="absolute -left-[2.35rem] top-1 h-3 w-3 animate-pulse rounded-full bg-gradient-to-r from-lime via-cyan to-violet" />
               <p className="font-mono text-xs uppercase tracking-wide text-cyan">
                 {item.period}
               </p>
